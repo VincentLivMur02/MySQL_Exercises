@@ -20,6 +20,22 @@
 
     Forza: È l'unico posto dove puoi filtrare usando i risultati delle funzioni di aggregazione.
 
+-------------------
+
+Per capire l'ordine di esecuzione dobbiamo pensare a una catena di montaggio:
+
+- FROM: Prendi la scatola dei dati.
+
+- WHERE: Scarta i pezzi difettosi (singole righe).
+
+- GROUP BY: Metti i pezzi simili in vari gruppi (raggruppamento).
+
+- FUNZIONI DI AGGREGAZIONE: Conta o somma i pezzi in ogni gruppo.
+
+- HAVING: Tieni solo i gruppi che sono più importanti / utili (filtro sui gruppi).
+
+- SELECT: Ho i risultati.
+
 */
 USE voti;
 
